@@ -1,0 +1,1 @@
+v2.2.7 (BUG-6602): Known issue: umbrella leaves 1 dry stripe down back; workaround is "walking sideways".
